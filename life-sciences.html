@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Sciences | Grade 11 Study Hub SA</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .life-sciences-hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+        }
+
+        .life-sciences-hero img {
+            display: block;
+            width: 100%;
+            max-width: 420px;
+            height: auto;
+            border-radius: 12px;
+        }
+
+        .life-sciences-hero > div {
+            flex: 1 1 280px;
+        }
+
+        .life-sciences-topics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+            margin-top: 20px;
+        }
+
+        .life-sciences-topics a {
+            display: block;
+            text-decoration: none;
+        }
+
+        .life-sciences-topics a:focus-visible {
+            outline: 3px solid currentColor;
+            outline-offset: 4px;
+        }
+
+        .life-sciences-note {
+            margin-top: 24px;
+        }
+
+        .term-section {
+            padding: 35px 20px;
+            margin: 30px 0;
+        }
+
+        .term-section h2 {
+            text-align: center;
+        }
+
+        .term-section > p {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .term-topics {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .term-topic {
+            display: block;
+            padding: 22px;
+            border-radius: 12px;
+            border: 1px solid rgba(128, 128, 128, 0.3);
+            text-decoration: none;
+            color: inherit;
+            transition: transform 0.2s;
+        }
+
+        .term-topic:hover {
+            transform: translateY(-5px);
+        }
+
+        .term-topic span {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Grade 11 Study Hub SA</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="life-sciences.html">Life Sciences</a>
+    </nav>
+</header>
+
+<main>
+
+    <section class="life-sciences-hero">
+        <div>
+            <h1>Life Sciences</h1>
+            <p>Study. Learn. Excel.</p>
+            <p>
+                Welcome to Life Sciences! Find study notes, diagrams,
+                revision questions and answers to help you prepare for your exams.
+            </p>
+        </div>
+
+        <img
+            src="life sciences study guide.png"
+            alt="Two learners studying Life Sciences together"
+        >
+    </section>
+
+    <section>
+        <h2>Life Sciences Topics</h2>
+        <p>Choose a topic to open its study notes.</p>
+
+        <div class="life-sciences-topics">
+            <a href="microorganisms.html" class="subject-card">
+                <h3>Biodiversity of Microorganisms</h3>
+                <p>Study microorganisms and their characteristics.</p>
+            </a>
+
+            <a href="plants.html" class="subject-card">
+                <h3>Biodiversity of Plants</h3>
+                <p>Explore plant groups, reproduction and pollination.</p>
+            </a>
+
+            <a href="animals.html" class="subject-card">
+                <h3>Biodiversity of Animals</h3>
+                <p>Learn about animal phyla and their body plans.</p>
+            </a>
+        </div>
+    </section>
+
+    <p class="life-sciences-note">
+        <strong>My diagrams here are just simple guides to help you understand.
+        For full detailed diagrams, please Google them.</strong>
+    </p>
+
+    <!-- TERM 2 SECTION -->
+    <section class="term-section" id="term-2">
+        <h2>TERM 2 – LIFE SCIENCES</h2>
+        <p>Explore the Term 2 topics below.</p>
+
+        <div class="term-topics">
+
+            <a href="term2-photosynthesis.html" class="term-topic">
+                <h3>1. Photosynthesis</h3>
+                <p>Learn how green plants make food using light energy.</p>
+                <span>Explore topic →</span>
+            </a>
+
+            <a href="term2-animal-nutrition.html" class="term-topic">
+                <h3>2. Animal Nutrition</h3>
+                <p>Study digestion, absorption and nutrition in animals.</p>
+                <span>Explore topic →</span>
+            </a>
+
+            <a href="term2-cellular-respiration.html" class="term-topic">
+                <h3>3. Cellular Respiration</h3>
+                <p>Understand how cells release energy from food.</p>
+                <span>Explore topic →</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TERM 3 SECTION -->
+    <section class="term-section" id="term-3">
+        <h2>TERM 3 – LIFE SCIENCES</h2>
+        <p>Explore the Term 3 topics below.</p>
+
+        <div class="term-topics">
+
+            <a href="term3-gaseous-exchange.html" class="term-topic">
+                <h3>1. Gaseous Exchange</h3>
+                <p>Learn how oxygen and carbon dioxide are exchanged.</p>
+                <span>Explore topic →</span>
+            </a>
+
+            <a href="term3-excretion.html" class="term-topic">
+                <h3>2. Excretion in Humans</h3>
+                <p>Study how the body removes metabolic waste.</p>
+                <span>Explore topic →</span>
+            </a>
+
+            <a href="term3-population-ecology.html" class="term-topic">
+                <h3>3. Population Ecology</h3>
+                <p>Explore populations and how they change over time.</p>
+                <span>Explore topic →</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- TERM 4 SECTION -->
+    <section class="term-section" id="term-4">
+        <h2>TERM 4 – LIFE SCIENCES</h2>
+        <p>Explore the Term 4 topic below.</p>
+
+        <div class="term-topics">
+
+            <a href="term4-human-impact.html" class="term-topic">
+                <h3>1. Human Impact on the Environment</h3>
+                <p>Learn how human activities affect the environment.</p>
+                <span>Explore topic →</span>
+            </a>
+
+        </div>
+    </section>
+<footer>
+    <p>Grade 11 Study Hub SA</p>
+    <p>Created by Andre Macamo</p>
+</footer>
+
+</body>
+</html>

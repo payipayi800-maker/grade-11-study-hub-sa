@@ -1,0 +1,769 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photosynthesis | Grade 11 Study Hub SA</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .lesson-container {
+            max-width: 1050px;
+            margin: auto;
+            padding: 25px 18px;
+        }
+
+        .lesson-header {
+            padding: 35px 20px;
+            text-align: center;
+            border-radius: 14px;
+            margin-bottom: 25px;
+        }
+
+        .lesson-card {
+            padding: 24px;
+            margin: 22px 0;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 12px;
+        }
+
+        .lesson-card h2 {
+            margin-top: 0;
+        }
+
+        .lesson-card h3 {
+            margin-top: 22px;
+        }
+
+        .diagram {
+            width: 100%;
+            max-width: 650px;
+            height: auto;
+            display: block;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+
+        .equation {
+            padding: 18px;
+            text-align: center;
+            border: 1px solid rgba(179, 0, 0, 0.35);
+            border-radius: 10px;
+            font-weight: bold;
+            margin: 18px 0;
+        }
+
+        .lesson-nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            margin: 20px 0;
+        }
+
+        .lesson-nav a {
+            padding: 10px 15px;
+            border: 1px solid rgba(0, 129, 75, 0.4);
+            border-radius: 8px;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .lesson-card li {
+            margin-bottom: 9px;
+            line-height: 1.6;
+        }
+
+        .note {
+            padding: 15px;
+            border-left: 4px solid #22be3c;
+            margin: 18px 0;
+            background: rgba(255, 0, 0, 0.09);
+        }
+
+        .question {
+            margin: 15px 0;
+        }
+
+        .question textarea {
+            width: 100%;
+            min-height: 65px;
+            padding: 10px;
+            margin-top: 8px;
+            border-radius: 8px;
+            border: 1px solid #999;
+            box-sizing: border-box;
+            font: inherit;
+        }
+
+        .lesson-button {
+            padding: 12px 20px;
+            border: 0;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .drawing-label {
+            font-size: 14px;
+            fill: currentColor;
+        }
+
+        @media(max-width:600px) {
+            .lesson-container { padding: 12px; }
+            .lesson-card { padding: 16px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="lesson-container">
+
+    <header class="lesson-header">
+        <p>GRADE 11 • LIFE SCIENCES • TERM 2</p>
+        <h1>PHOTOSYNTHESIS</h1>
+        <p>Understand how green plants manufacture food using light energy.</p>
+    </header>
+
+    <nav class="lesson-nav">
+        <a href="index.html">Home</a>
+        <a href="life-sciences.html">Life Sciences</a>
+        <a href="#process">Process</a>
+        <a href="#importance">Importance</a>
+        <a href="#atp">ATP</a>
+        <a href="#factors">Limiting factors</a>
+        <a href="#greenhouse">Greenhouses</a>
+        <a href="#experiment">Experiment</a>
+    </nav>
+
+    <!-- SECTION 1 -->
+    <section class="lesson-card" id="process">
+
+        <h2>1. PROCESS OF PHOTOSYNTHESIS</h2>
+
+        <h3>1.1 What is photosynthesis?</h3>
+
+        <p>
+            Photosynthesis is the process by which chlorophyll in the
+            chloroplasts of green plants absorbs radiant energy from the sun,
+            carbon dioxide from the atmosphere and water from the soil to
+            produce carbohydrates such as glucose.
+        </p>
+
+        <p>
+            Oxygen is released into the atmosphere during photosynthesis.
+            Enzymes in the cell are also needed for the process.
+            Excess glucose is converted into starch in the plant.
+        </p>
+
+        <h3>1.2 Requirements and products</h3>
+
+        <ul>
+            <li><b>Light energy:</b> Supplies energy for photosynthesis.</li>
+            <li><b>Chlorophyll:</b> Absorbs radiant energy.</li>
+            <li><b>Carbon dioxide:</b> Obtained from the atmosphere.</li>
+            <li><b>Water:</b> Absorbed from the soil through the roots.</li>
+            <li><b>Glucose:</b> A carbohydrate produced during photosynthesis.</li>
+            <li><b>Oxygen:</b> Released into the atmosphere.</li>
+        </ul>
+
+        <div class="equation">
+            CARBON DIOXIDE + WATER
+            <br><br>
+            <span>↓ Light energy, chlorophyll and enzymes ↓</span>
+            <br><br>
+            GLUCOSE + OXYGEN
+        </div>
+
+        <h3>1.3 Where does photosynthesis take place?</h3>
+
+        <p>
+            Photosynthesis takes place in the chloroplasts of plant cells.
+            Chloroplasts contain chlorophyll, which absorbs light energy.
+        </p>
+
+        <h3>Drawing 1: Structure of a chloroplast</h3>
+
+        <svg class="diagram" viewBox="0 0 650 410"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <rect x="65" y="65" width="400" height="270" rx="120"
+                  fill="#b7dca4" stroke="#247b42" stroke-width="5"/>
+
+            <rect x="78" y="78" width="374" height="244" rx="110"
+                  fill="#d9efbd" stroke="#247b42" stroke-width="2"/>
+
+            <g fill="#70a96c" stroke="#286b39" stroke-width="2">
+                <rect x="165" y="140" width="65" height="15" rx="5"/>
+                <rect x="165" y="158" width="65" height="15" rx="5"/>
+                <rect x="165" y="176" width="65" height="15" rx="5"/>
+                <rect x="165" y="194" width="65" height="15" rx="5"/>
+
+                <rect x="305" y="205" width="65" height="15" rx="5"/>
+                <rect x="305" y="223" width="65" height="15" rx="5"/>
+                <rect x="305" y="241" width="65" height="15" rx="5"/>
+                <rect x="305" y="259" width="65" height="15" rx="5"/>
+            </g>
+
+            <g stroke="#286b39" stroke-width="4">
+                <path d="M230 165 L305 225"/>
+                <path d="M230 195 L305 250"/>
+            </g>
+
+            <g class="drawing-label">
+                <text x="70" y="35">Outer membrane</text>
+                <path d="M145 40 L145 72" stroke="currentColor" fill="none"/>
+
+                <text x="470" y="85">Inner membrane</text>
+                <path d="M465 90 L440 110" stroke="currentColor" fill="none"/>
+
+                <text x="470" y="160">Stroma</text>
+                <path d="M460 165 L390 180" stroke="currentColor" fill="none"/>
+
+                <text x="30" y="220">Granum</text>
+                <path d="M95 216 L165 185" stroke="currentColor" fill="none"/>
+
+                <text x="475" y="280">Thylakoid</text>
+                <path d="M470 275 L370 266" stroke="currentColor" fill="none"/>
+            </g>
+        </svg>
+
+        <p>
+            <b>Important:</b> A granum is a stack of thylakoids.
+            The fluid surrounding the grana is called the stroma.
+        </p>
+
+        <h3>1.4 The two phases of photosynthesis</h3>
+
+        <p>Photosynthesis occurs in two phases:</p>
+
+        <ul>
+            <li>Light phase – light is required.</li>
+            <li>Dark phase – light is not directly required.</li>
+        </ul>
+
+        <h3>The light phase</h3>
+
+        <ul>
+            <li>Takes place in the grana of the chloroplast.</li>
+            <li>Chlorophyll absorbs radiant energy from the sun.</li>
+            <li>Radiant energy is transformed into chemical energy.</li>
+            <li>Water molecules are split into hydrogen and oxygen atoms. This is called photolysis.</li>
+            <li>Energy-rich hydrogen atoms are transferred to the dark phase.</li>
+            <li>Oxygen is released into the atmosphere.</li>
+            <li>ATP is formed and used in the dark phase.</li>
+        </ul>
+
+        <h3>The dark phase</h3>
+
+        <ul>
+            <li>Takes place in the stroma of the chloroplast.</li>
+            <li>Carbon dioxide is absorbed from the atmosphere.</li>
+            <li>Carbon dioxide combines with energy-rich hydrogen from the light phase.</li>
+            <li>Energy released from ATP is used in the process.</li>
+            <li>Energy-rich carbohydrates such as glucose are formed.</li>
+            <li>Excess glucose is converted into starch for storage.</li>
+        </ul>
+
+        <h3>Drawing 2: The two phases</h3>
+
+        <svg class="diagram" viewBox="0 0 650 370"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <rect x="170" y="10" width="310" height="65" rx="12"
+                  fill="#d6edbf" stroke="#39854c" stroke-width="2"/>
+            <text x="325" y="37" text-anchor="middle" fill="#173c24"
+                  font-size="18" font-weight="bold">LIGHT PHASE</text>
+            <text x="325" y="58" text-anchor="middle" fill="#173c24"
+                  font-size="13">Grana</text>
+
+            <path d="M325 75 V115" stroke="currentColor" stroke-width="3"/>
+            <path d="M315 105 L325 115 L335 105" fill="none"
+                  stroke="currentColor" stroke-width="3"/>
+
+            <rect x="170" y="120" width="310" height="70" rx="12"
+                  fill="#fff0b5" stroke="#b18a20" stroke-width="2"/>
+            <text x="325" y="148" text-anchor="middle" fill="#543c00"
+                  font-size="16" font-weight="bold">ATP + Hydrogen</text>
+            <text x="325" y="170" text-anchor="middle" fill="#543c00"
+                  font-size="13">Transferred to dark phase</text>
+
+            <path d="M325 190 V230" stroke="currentColor" stroke-width="3"/>
+            <path d="M315 220 L325 230 L335 220" fill="none"
+                  stroke="currentColor" stroke-width="3"/>
+
+            <rect x="170" y="235" width="310" height="65" rx="12"
+                  fill="#cce5fa" stroke="#367db0" stroke-width="2"/>
+            <text x="325" y="263" text-anchor="middle" fill="#173c59"
+                  font-size="18" font-weight="bold">DARK PHASE</text>
+            <text x="325" y="284" text-anchor="middle" fill="#173c59"
+                  font-size="13">Stroma + carbon dioxide</text>
+
+            <path d="M325 300 V330" stroke="currentColor" stroke-width="3"/>
+            <text x="325" y="355" text-anchor="middle"
+                  fill="currentColor" font-size="17" font-weight="bold">
+                GLUCOSE
+            </text>
+        </svg>
+
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="lesson-card" id="importance">
+
+        <h2>2. IMPORTANCE OF PHOTOSYNTHESIS</h2>
+
+        <p>Photosynthesis is important because it:</p>
+
+        <ol>
+            <li>
+                Keeps oxygen levels in the atmosphere and water relatively
+                constant. Oxygen is needed for cellular respiration.
+            </li>
+            <li>
+                Keeps carbon dioxide levels in the atmosphere and water
+                relatively constant.
+            </li>
+            <li>
+                Provides food for heterotrophic organisms.
+            </li>
+        </ol>
+
+        <div class="note">
+            <b>Remember:</b> Without photosynthesis, food chains would be
+            seriously affected because plants provide food and energy for
+            other organisms.
+        </div>
+
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="lesson-card" id="atp">
+
+        <h2>3. ATP AS AN ENERGY CARRIER IN CELLS</h2>
+
+        <h3>What is ATP?</h3>
+
+        <p>
+            ATP stands for adenosine triphosphate. It is an energy carrier
+            in cells.
+        </p>
+
+        <p>
+            When a cell needs energy, ATP is broken down and energy is
+            released. Cells use this energy to carry out important activities.
+        </p>
+
+        <h3>Functions of ATP</h3>
+
+        <ul>
+            <li>Provides energy for muscle cells to contract.</li>
+            <li>Provides energy for the production of important molecules such as proteins and fats.</li>
+            <li>Provides energy for moving substances across cell membranes.</li>
+        </ul>
+
+        <h3>Drawing 3: ATP structure</h3>
+
+        <svg class="diagram" viewBox="0 0 650 190"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <g font-size="17" text-anchor="middle" font-weight="bold">
+                <rect x="40" y="60" width="160" height="65" rx="12"
+                      fill="#bcd9f5" stroke="#3474aa" stroke-width="2"/>
+                <text x="120" y="98" fill="#163b5c">Adenine</text>
+
+                <rect x="245" y="60" width="160" height="65" rx="12"
+                      fill="#d8eebf" stroke="#50823d" stroke-width="2"/>
+                <text x="325" y="98" fill="#284a1d">Ribose</text>
+
+                <rect x="445" y="60" width="65" height="65" rx="12"
+                      fill="#ffe4a8" stroke="#b18a20" stroke-width="2"/>
+                <rect x="520" y="60" width="65" height="65" rx="12"
+                      fill="#ffe4a8" stroke="#b18a20" stroke-width="2"/>
+                <text x="477" y="98" fill="#604400">P</text>
+                <text x="552" y="98" fill="#604400">P</text>
+            </g>
+
+            <path d="M200 92 H245 M405 92 H445 M510 92 H520"
+                  stroke="currentColor" stroke-width="3"/>
+
+            <text x="515" y="150" text-anchor="middle"
+                  font-size="13" fill="currentColor">Part of the phosphate chain</text>
+            <text x="325" y="25" text-anchor="middle"
+                  font-size="15" fill="currentColor">
+                Simplified ATP structure
+            </text>
+        </svg>
+
+        <p>
+            ATP contains adenine, ribose and three phosphate groups.
+            When ATP is broken down, energy becomes available for cell activities.
+        </p>
+
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="lesson-card" id="factors">
+
+        <h2>4. FACTORS THAT INFLUENCE THE RATE OF PHOTOSYNTHESIS</h2>
+
+        <h3>4.1 Light intensity</h3>
+
+        <ul>
+            <li>At low light intensity, the rate of photosynthesis is low.</li>
+            <li>As light intensity increases, the rate of photosynthesis increases.</li>
+            <li>This continues up to a certain point.</li>
+            <li>Above the optimum, the rate remains constant because another factor, such as carbon dioxide, becomes limiting.</li>
+        </ul>
+
+        <h3>Drawing 4: Light intensity graph</h3>
+
+        <svg class="diagram" viewBox="0 0 600 350"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M75 25 V280 H550" fill="none"
+                  stroke="currentColor" stroke-width="3"/>
+
+            <path d="M75 280 C130 245 180 155 255 105 S390 85 520 85"
+                  fill="none" stroke="#27965b" stroke-width="5"/>
+
+            <text x="310" y="330" text-anchor="middle"
+                  font-size="16" fill="currentColor">Light intensity</text>
+            <text x="20" y="155" text-anchor="middle"
+                  transform="rotate(-90 20 155)"
+                  font-size="16" fill="currentColor">
+                Rate of photosynthesis
+            </text>
+
+            <text x="395" y="65" fill="currentColor" font-size="14">
+                Constant rate
+            </text>
+        </svg>
+
+        <h3>4.2 Carbon dioxide concentration</h3>
+
+        <ul>
+            <li>At low carbon dioxide concentration, the rate of photosynthesis is low.</li>
+            <li>As carbon dioxide concentration increases, the rate of photosynthesis increases.</li>
+            <li>This continues up to a certain point.</li>
+            <li>Above the optimum concentration, the rate remains constant.</li>
+        </ul>
+
+        <h3>4.3 Temperature</h3>
+
+        <ul>
+            <li>At low temperatures, the rate of photosynthesis is low because enzymes become inactive.</li>
+            <li>As temperature increases, the rate of photosynthesis increases.</li>
+            <li>Above the optimum temperature, the rate decreases.</li>
+            <li>Very high temperatures cause enzymes to denature and stop functioning.</li>
+        </ul>
+
+        <h3>Drawing 5: Temperature graph</h3>
+
+        <svg class="diagram" viewBox="0 0 600 350"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M75 25 V280 H550" fill="none"
+                  stroke="currentColor" stroke-width="3"/>
+
+            <path d="M75 275 C145 250 205 160 285 80
+                     C335 30 390 65 445 175
+                     C470 220 500 255 530 270"
+                  fill="none" stroke="#d28a2a" stroke-width="5"/>
+
+            <text x="310" y="330" text-anchor="middle"
+                  font-size="16" fill="currentColor">Temperature</text>
+
+            <text x="20" y="155" text-anchor="middle"
+                  transform="rotate(-90 20 155)"
+                  font-size="16" fill="currentColor">
+                Rate of photosynthesis
+            </text>
+
+            <text x="285" y="55" font-size="14"
+                  fill="currentColor">Optimum</text>
+        </svg>
+
+        <div class="note">
+            <b>Exam tip:</b> A limiting factor is a factor that prevents
+            photosynthesis from increasing further when it is in short supply.
+        </div>
+
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="lesson-card" id="greenhouse">
+
+        <h2>5. OPTIMUM CONDITIONS IN A GREENHOUSE TO IMPROVE CROP YIELD</h2>
+
+        <p>
+            A greenhouse allows scientists and farmers to control conditions
+            that influence the rate of photosynthesis.
+        </p>
+
+        <h3>Three important conditions</h3>
+
+        <ol>
+            <li>
+                <b>Light:</b> Provide suitable light intensity so plants
+                receive enough radiant energy.
+            </li>
+            <li>
+                <b>Temperature:</b> Maintain an optimum temperature for
+                enzymes involved in photosynthesis.
+            </li>
+            <li>
+                <b>Carbon dioxide:</b> Maintain a suitable carbon dioxide
+                concentration for photosynthesis.
+            </li>
+        </ol>
+
+        <p>
+            When these conditions are controlled at suitable levels,
+            photosynthesis can increase and crop yield can improve.
+        </p>
+
+        <h3>Drawing 6: Greenhouse</h3>
+
+        <svg class="diagram" viewBox="0 0 600 340"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M75 270 L75 140 L300 35 L525 140 L525 270 Z"
+                  fill="#d8f0df" stroke="#39854c" stroke-width="5"/>
+
+            <path d="M75 140 L300 35 L525 140"
+                  fill="none" stroke="#39854c" stroke-width="5"/>
+
+            <path d="M300 35 V270" stroke="#39854c" stroke-width="4"/>
+
+            <g stroke="#34864c" stroke-width="4" fill="#75bd76">
+                <path d="M150 265 V205 M150 225 Q115 200 125 180 Q150 188 150 225"/>
+                <path d="M225 265 V195 M225 225 Q195 190 205 170 Q230 190 225 225"/>
+                <path d="M375 265 V200 M375 225 Q345 190 355 175 Q380 185 375 225"/>
+                <path d="M450 265 V205 M450 230 Q420 190 430 175 Q455 190 450 230"/>
+            </g>
+
+            <g fill="#e3a629">
+                <circle cx="115" cy="55" r="20"/>
+            </g>
+
+            <g stroke="#e3a629" stroke-width="3">
+                <path d="M115 20 V5 M80 55 H65 M150 55 H165 M90 30 L78 18"/>
+            </g>
+
+            <g font-size="14" fill="#21452b">
+                <text x="25" y="305">Sunlight enters the greenhouse</text>
+                <text x="355" y="305">Plants grow under controlled conditions</text>
+            </g>
+        </svg>
+
+        <div class="note">
+            Remember that more light, carbon dioxide or heat does not always
+            mean more photosynthesis. Each factor has an optimum level.
+        </div>
+
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="lesson-card" id="experiment">
+
+        <h2>6. EXPERIMENT: LIGHT IS NECESSARY FOR PHOTOSYNTHESIS</h2>
+
+        <h3>Aim</h3>
+        <p>
+            To investigate whether light is necessary for photosynthesis.
+        </p>
+
+        <h3>Apparatus and materials</h3>
+        <ul>
+            <li>A potted plant</li>
+            <li>Black paper</li>
+            <li>Paper clips</li>
+            <li>Beaker containing water</li>
+            <li>Boiling tube containing alcohol or methylated spirits</li>
+            <li>Water bath</li>
+            <li>Iodine solution</li>
+            <li>Forceps</li>
+        </ul>
+
+        <h3>Method</h3>
+        <ol>
+            <li>Keep a healthy potted plant in a dark cupboard for 48 hours to destarch it.</li>
+            <li>Cover part of a leaf with black paper on both sides.</li>
+            <li>Place the plant in sunlight for several hours.</li>
+            <li>Remove the covered leaf.</li>
+            <li>Boil the leaf in water to kill the cells and stop chemical reactions.</li>
+            <li>Heat the leaf in alcohol using a water bath to remove chlorophyll.</li>
+            <li>Rinse the leaf in warm water to soften it.</li>
+            <li>Place the leaf on a white tile and add iodine solution.</li>
+        </ol>
+
+        <h3>Drawing 7: Covered leaf experiment</h3>
+
+        <svg class="diagram" viewBox="0 0 600 300"
+             xmlns="http://www.w3.org/2000/svg">
+
+            <path d="M300 255 Q125 210 170 70 Q300 5 430 70 Q475 210 300 255 Z"
+                  fill="#b7d88c" stroke="#347d43" stroke-width="4"/>
+
+            <path d="M300 255 L300 30 M300 155 L215 95 M300 175 L390 100"
+                  fill="none" stroke="#347d43" stroke-width="3"/>
+
+            <rect x="255" y="55" width="90" height="95"
+                  fill="#333" stroke="#111" stroke-width="3"/>
+
+            <text x="300" y="45" text-anchor="middle"
+                  font-size="15" fill="currentColor">
+                Black paper
+            </text>
+
+            <path d="M345 95 L465 70" stroke="currentColor" stroke-width="2"/>
+            <text x="470" y="65" font-size="14" fill="currentColor">
+                Covered area
+            </text>
+
+            <text x="300" y="290" text-anchor="middle"
+                  font-size="14" fill="currentColor">
+                Leaf partly covered to block light
+            </text>
+        </svg>
+
+        <h3>Expected results</h3>
+
+        <ul>
+            <li>The part of the leaf exposed to light turns blue-black with iodine because starch is present.</li>
+            <li>The covered part remains yellow-brown because starch was not produced there.</li>
+        </ul>
+
+        <h3>Conclusion</h3>
+        <p>
+            Light is necessary for photosynthesis because starch is produced
+            in the parts of the leaf that receive light.
+        </p>
+
+        <h3>Why are these steps important?</h3>
+
+        <ul>
+            <li><b>Destarching:</b> Removes previously stored starch from the leaf.</li>
+            <li><b>Boiling in water:</b> Kills the leaf cells and stops reactions.</li>
+            <li><b>Boiling in alcohol:</b> Removes chlorophyll so the iodine colour change can be seen.</li>
+            <li><b>Adding iodine:</b> Tests for the presence of starch.</li>
+        </ul>
+
+    </section>
+
+    <!-- REVISION -->
+    <section class="lesson-card" id="revision">
+
+        <h2>PHOTOSYNTHESIS REVISION TEST</h2>
+
+        <p>Test your understanding of this topic.</p>
+
+        <form id="photosynthesisQuiz">
+
+            <div class="question">
+                <b>1. Where does photosynthesis take place?</b>
+                <br>
+                <label><input type="radio" name="q1" value="a"> Mitochondrion</label><br>
+                <label><input type="radio" name="q1" value="b"> Chloroplast</label><br>
+                <label><input type="radio" name="q1" value="c"> Nucleus</label>
+            </div>
+
+            <div class="question">
+                <b>2. Which pigment absorbs light energy?</b>
+                <br>
+                <label><input type="radio" name="q2" value="a"> Chlorophyll</label><br>
+                <label><input type="radio" name="q2" value="b"> Haemoglobin</label><br>
+                <label><input type="radio" name="q2" value="c"> Insulin</label>
+            </div>
+
+            <div class="question">
+                <b>3. Where does the light phase take place?</b>
+                <br>
+                <label><input type="radio" name="q3" value="a"> Stroma</label><br>
+                <label><input type="radio" name="q3" value="b"> Cytoplasm</label><br>
+                <label><input type="radio" name="q3" value="c"> Grana</label>
+            </div>
+
+            <div class="question">
+                <b>4. What is photolysis?</b>
+                <br>
+                <label><input type="radio" name="q4" value="a"> Splitting of water using light energy</label><br>
+                <label><input type="radio" name="q4" value="b"> Formation of starch</label><br>
+                <label><input type="radio" name="q4" value="c"> Absorption of glucose</label>
+            </div>
+
+            <div class="question">
+                <b>5. Which substance is tested using iodine solution?</b>
+                <br>
+                <label><input type="radio" name="q5" value="a"> Protein</label><br>
+                <label><input type="radio" name="q5" value="b"> Starch</label><br>
+                <label><input type="radio" name="q5" value="c"> Fat</label>
+            </div>
+
+            <button type="button" class="lesson-button"
+                    onclick="markQuiz()">Submit answers</button>
+
+            <p id="quizResult" aria-live="polite"></p>
+
+        </form>
+
+    </section>
+
+    <div class="lesson-nav">
+        <a href="life-sciences.html">← Back to Life Sciences</a>
+        <a href="term2-animal-nutrition.html">Next: Animal Nutrition →</a>
+    </div>
+
+    <footer style="text-align:center;padding:25px;">
+        <p>Grade 11 Study Hub SA</p>
+        <p>Learn. Understand. Achieve.</p>
+        <p>Created by Andre Macamo</p>
+    </footer>
+
+</div>
+
+<script>
+function markQuiz() {
+    const answers = {
+        q1: "b",
+        q2: "a",
+        q3: "c",
+        q4: "a",
+        q5: "b"
+    };
+
+    let score = 0;
+    let unanswered = 0;
+
+    for (let question in answers) {
+        const selected = document.querySelector(
+            'input[name="' + question + '"]:checked'
+        );
+
+        if (!selected) {
+            unanswered++;
+        } else if (selected.value === answers[question]) {
+            score++;
+        }
+    }
+
+    const result = document.getElementById("quizResult");
+
+    if (unanswered > 0) {
+        result.textContent =
+            "Please answer all five questions before submitting.";
+        return;
+    }
+
+    result.innerHTML =
+        "Your score: " + score + "/5 (" +
+        Math.round(score / 5 * 100) + "%). " +
+        (score === 5 ? "Excellent work!" :
+        "Keep studying and try again!");
+}
+</script>
+
+</body>
+</html>
