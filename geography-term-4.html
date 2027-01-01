@@ -1,0 +1,514 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Geography Term 4 | Study Hub SA</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .term-hero {
+            background: linear-gradient(135deg, #238653, #36A96D);
+            color: white;
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        .term-hero h2 {
+            font-size: 36px;
+            margin-bottom: 10px;
+        }
+
+        .term-content {
+            max-width: 1100px;
+            margin: auto;
+            padding: 35px 20px;
+        }
+
+        .topic-navigation {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+            margin-bottom: 35px;
+        }
+
+        .topic-navigation a {
+            background: white;
+            color: #238653;
+            padding: 18px;
+            border: 1px solid #E0EDE3;
+            border-radius: 12px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .topic-navigation a:hover {
+            transform: translateY(-4px);
+            background: #EAF5ED;
+        }
+
+        .topic-section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 12px;
+            border: 1px solid #E0EDE3;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.04);
+        }
+
+        .topic-section h3 {
+            color: #238653;
+            margin-bottom: 15px;
+        }
+
+        .topic-section h4 {
+            color: #176B40;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        .topic-section ul {
+            padding-left: 22px;
+        }
+
+        .topic-section li {
+            margin-bottom: 8px;
+        }
+
+        .study-tip {
+            background: #EAF5ED;
+            padding: 20px;
+            border-left: 5px solid #238653;
+            border-radius: 8px;
+            margin-top: 20px;
+        }
+
+        .back-link {
+            display: inline-block;
+            background: #238653;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+
+        .back-link:hover {
+            background: #176B40;
+        }
+
+        @media (max-width: 600px) {
+            .term-hero h2 {
+                font-size: 29px;
+            }
+
+            .topic-section {
+                padding: 20px;
+            }
+        }
+/* Geography Term 4 diagrams */
+.diagram-box {
+    background: #F5FAF6;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 20px 0;
+    border: 1px solid #DCE9DF;
+    text-align: center;
+}
+
+.soil-layer {
+    padding: 15px;
+    border-bottom: 2px solid white;
+    color: #26382C;
+    font-weight: bold;
+}
+
+.soil-o { background: #C6A77A; }
+.soil-a { background: #795438; color: white; }
+.soil-b { background: #B87945; }
+.soil-c { background: #D6BD91; }
+.soil-r { background: #8B8B8B; color: white; }
+
+.energy-flow {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.energy-step {
+    background: #EAF5ED;
+    border: 1px solid #B9D9C2;
+    border-radius: 9px;
+    padding: 14px;
+    font-weight: bold;
+}
+
+.energy-arrow {
+    color: #238653;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.practice-question {
+    margin: 15px 0;
+    padding: 15px;
+    background: #F5FAF6;
+    border-radius: 8px;
+}
+
+.answers {
+    margin-top: 20px;
+    padding: 18px;
+    background: #EAF5ED;
+    border-radius: 10px;
+}
+
+.answers summary {
+    color: #176B40;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.answers li {
+    margin-bottom: 10px;
+}
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Grade 11 Study Hub SA</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="life-sciences.html">Life Sciences</a>
+        <a href="geography.html">Geography</a>
+    </nav>
+</header>
+
+<section class="term-hero">
+    <h2>Geography – Term 4</h2>
+    <p>Resources and Sustainability</p>
+    <p>Study. Learn. Excel.</p>
+</section>
+
+<main class="term-content">
+
+    <h2>Term 4 Topics</h2>
+    <p>Use the links below to move between the topics.</p>
+
+    <div class="topic-navigation">
+        <a href="#soil-formation">1. Soil Formation and Soil Profile</a>
+        <a href="#soil-erosion">2. Soil Erosion and Management</a>
+        <a href="#conventional-energy">3. Conventional Energy Sources</a>
+        <a href="#renewable-energy">4. Non-Conventional Energy Sources</a>
+        <a href="#energy-management">5. Energy Management</a>
+    </div>
+
+    <section class="topic-section" id="soil-formation">
+        <h3>1. Soil Formation and Soil Profile</h3>
+
+        <h4>What is soil?</h4>
+        <p>
+            Soil is the upper layer of the Earth's surface. It contains
+            mineral particles, organic matter, water and air. Soil supports
+            plant growth and provides a habitat for many organisms.
+        </p>
+
+        <h4>Factors affecting soil formation</h4>
+        <ul>
+            <li><strong>Parent material:</strong> The original rock from which soil develops.</li>
+            <li><strong>Climate:</strong> Rainfall and temperature influence weathering and soil development.</li>
+            <li><strong>Relief:</strong> Steep slopes experience more run-off and erosion, while gentle slopes often allow deeper soil to develop.</li>
+            <li><strong>Biological activity:</strong> Plants, animals and soil organisms influence humus, soil structure and aeration.</li>
+            <li><strong>Time:</strong> Soil needs time to develop distinct layers or horizons.</li>
+        </ul>
+
+        <h4>The soil profile</h4>
+        <p>
+            A soil profile is a vertical section through the soil showing
+            its different layers, known as soil horizons.
+        </p>
+
+        <ul>
+            <li><strong>O Horizon:</strong> The organic layer containing dead and decomposing plant material.</li>
+            <li><strong>A Horizon (Topsoil):</strong> Contains mineral particles and humus. Many plant roots and soil organisms are found here.</li>
+            <li><strong>B Horizon (Subsoil):</strong> Contains minerals and clay, with less humus than topsoil.</li>
+            <li><strong>C Horizon:</strong> Contains partly weathered rock material.</li>
+            <li><strong>R Horizon (Bedrock):</strong> The solid rock beneath the soil.</li>
+        </ul>
+
+        <div class="study-tip">
+            <strong>Remember:</strong> The A horizon is the topsoil, while
+            the B horizon is the subsoil. Learn the order of the soil
+            horizons for diagram questions.
+        </div>
+    </section>
+
+    <section class="topic-section" id="soil-erosion">
+        <h3>2. Soil Erosion and Management</h3>
+
+        <h4>What is soil erosion?</h4>
+        <p>
+            Soil erosion is the removal of the upper layer of soil by
+            agents such as running water and wind.
+        </p>
+
+        <h4>Causes of soil erosion</h4>
+        <ul>
+            <li>Overstocking and overgrazing by animals.</li>
+            <li>Incorrect farming methods, such as repeated deep ploughing.</li>
+            <li>Lack of crop rotation.</li>
+            <li>Planting crops down a slope instead of along the contour.</li>
+            <li>Removal of natural vegetation.</li>
+        </ul>
+
+        <h4>Effects of soil erosion</h4>
+        <ul>
+            <li>Loss of fertile topsoil.</li>
+            <li>Reduced soil nutrients and water-holding capacity.</li>
+            <li>Lower crop production.</li>
+            <li>Sediment can enter rivers and dams.</li>
+            <li>Damage to ecosystems and landscapes.</li>
+            <li>Increased costs for farmers and communities.</li>
+        </ul>
+
+        <h4>Management strategies</h4>
+        <ul>
+            <li>Use contour ploughing on sloping land.</li>
+            <li>Plant windbreaks to reduce wind erosion.</li>
+            <li>Use crop rotation.</li>
+            <li>Avoid overgrazing.</li>
+            <li>Keep grass strips between cultivated fields.</li>
+            <li>Protect wetlands and riverbank vegetation.</li>
+            <li>Plant vegetation to increase water infiltration.</li>
+        </ul>
+
+        <div class="study-tip">
+            <strong>Study tip:</strong> Be able to explain the difference
+            between the causes, effects and prevention of soil erosion.
+        </div>
+    </section>
+
+    <section class="topic-section" id="conventional-energy">
+        <h3>3. Conventional Energy Sources</h3>
+
+        <h4>What are conventional energy sources?</h4>
+        <p>
+            Conventional energy sources are traditional sources of energy
+            that have been widely used to produce electricity and meet
+            people's energy needs.
+        </p>
+
+        <h4>Hydro-electric power</h4>
+        <p>
+            Hydro-electric power is produced by changing the energy of
+            flowing water into electrical energy, usually at a dam.
+        </p>
+
+        <strong>Advantages:</strong>
+        <ul>
+            <li>It is a renewable energy source.</li>
+            <li>It produces no direct air pollution during electricity generation.</li>
+            <li>Water can be stored for later electricity generation.</li>
+        </ul>
+
+        <strong>Disadvantages:</strong>
+        <ul>
+            <li>Building dams is expensive.</li>
+            <li>Large areas of land may be flooded.</li>
+            <li>Dams can change natural habitats and river flow.</li>
+        </ul>
+
+        <h4>Thermal electricity</h4>
+        <p>
+            Thermal power stations burn fossil fuels such as coal, gas
+            and oil to produce heat. This heat is used to generate
+            electricity.
+        </p>
+
+        <h4>Coal energy</h4>
+        <p>
+            Coal is an important energy resource in South Africa and is
+            widely used to generate electricity.
+        </p>
+
+        <strong>Advantages of coal:</strong>
+        <ul>
+            <li>It is widely available in South Africa.</li>
+            <li>It can provide a reliable supply of electricity.</li>
+            <li>Coal-fired electricity has established technology and infrastructure.</li>
+        </ul>
+
+        <strong>Disadvantages of coal:</strong>
+        <ul>
+            <li>Burning coal releases greenhouse gases.</li>
+            <li>It contributes to air pollution.</li>
+            <li>Mining can destroy habitats and disturb communities.</li>
+            <li>It produces waste that must be managed.</li>
+        </ul>
+
+        <h4>Nuclear energy</h4>
+        <p>
+            Nuclear energy uses nuclear fission to release heat.
+            The heat is used to produce steam, which turns turbines
+            to generate electricity.
+        </p>
+
+        <strong>Advantages:</strong>
+        <ul>
+            <li>It can produce large amounts of electricity.</li>
+            <li>It produces relatively low greenhouse gas emissions during operation.</li>
+            <li>It can provide a reliable supply of electricity.</li>
+        </ul>
+
+        <strong>Disadvantages:</strong>
+        <ul>
+            <li>Radioactive waste must be stored safely.</li>
+            <li>Power stations are expensive to build.</li>
+            <li>Accidents can have serious consequences.</li>
+        </ul>
+
+        <h4>Koeberg Nuclear Power Station</h4>
+        <p>
+            Koeberg is a nuclear power station in South Africa. It is
+            situated near Melkbosstrand, north of Cape Town, in the
+            Western Cape.
+        </p>
+    </section>
+
+    <section class="topic-section" id="renewable-energy">
+        <h3>4. Non-Conventional Energy Sources</h3>
+
+        <h4>Solar energy</h4>
+        <p>
+            Solar energy uses energy from the Sun to generate electricity.
+            Solar panels contain cells that convert sunlight into
+            electrical energy.
+        </p>
+
+        <strong>Advantages:</strong>
+        <ul>
+            <li>Sunlight is a renewable energy source.</li>
+            <li>It does not produce direct air pollution during electricity generation.</li>
+            <li>It can be used in many places, including remote areas.</li>
+        </ul>
+
+        <strong>Disadvantages:</strong>
+        <ul>
+            <li>Solar panels and equipment can be expensive to install.</li>
+            <li>Electricity production depends on sunlight.</li>
+            <li>Cloudy weather can reduce electricity generation.</li>
+        </ul>
+
+        <h4>Wind energy</h4>
+        <p>
+            Wind energy uses moving air to turn turbine blades.
+            The turbine drives a generator that produces electricity.
+        </p>
+
+        <h4>Types of wind farms</h4>
+        <ul>
+            <li><strong>Onshore:</strong> Built on land.</li>
+            <li><strong>Nearshore:</strong> Built close to the coast.</li>
+            <li><strong>Offshore:</strong> Built in the sea.</li>
+        </ul>
+
+        <strong>Advantages:</strong>
+        <ul>
+            <li>Wind is a renewable resource.</li>
+            <li>It produces electricity without burning fossil fuels.</li>
+            <li>It can provide electricity to some rural areas.</li>
+        </ul>
+
+        <strong>Disadvantages:</strong>
+        <ul>
+            <li>Wind speed is not always constant.</li>
+            <li>Turbines can produce noise.</li>
+            <li>Wind farms can affect the appearance of landscapes.</li>
+            <li>They may affect birds and other wildlife.</li>
+        </ul>
+
+        <h4>Wind power in South Africa</h4>
+        <p>
+            South Africa has areas with suitable wind conditions for
+            generating electricity. The study guide discusses wind
+            projects in the Western Cape, including Klipheuwel and Darling.
+        </p>
+
+        <div class="study-tip">
+            <strong>Remember:</strong> Solar and wind energy are
+            non-conventional renewable energy sources. Be able to give
+            advantages and disadvantages of each.
+        </div>
+    </section>
+
+    <section class="topic-section" id="energy-management">
+        <h3>5. Energy Management</h3>
+
+        <h4>What is energy management?</h4>
+        <p>
+            Energy management involves using energy efficiently and
+            reducing unnecessary energy use, while meeting the needs
+            of people and the economy.
+        </p>
+
+        <h4>Eight goals of energy management</h4>
+        <ol>
+            <li><strong>Improve the health of the nation:</strong> Reduce harmful pollution that affects people's health.</li>
+            <li><strong>Create jobs:</strong> Energy-efficient industries and installations can create employment.</li>
+            <li><strong>Alleviate energy poverty:</strong> Encourage efficient energy use and improve access to affordable energy.</li>
+            <li><strong>Reduce environmental pollution:</strong> Limit harmful pollution from electricity generation.</li>
+            <li><strong>Reduce carbon dioxide emissions:</strong> Lower emissions that contribute to climate change.</li>
+            <li><strong>Improve industrial competitiveness:</strong> Efficient energy use can help industries reduce costs.</li>
+            <li><strong>Enhance energy security:</strong> Reduce dependence on imported energy sources and supply disruptions.</li>
+            <li><strong>Create additional power generation capacity:</strong> Improve the ability to meet future electricity demand.</li>
+        </ol>
+
+        <h4>Why is energy management important?</h4>
+        <ul>
+            <li>It reduces unnecessary energy use.</li>
+            <li>It can lower pollution.</li>
+            <li>It supports economic development.</li>
+            <li>It helps protect natural resources.</li>
+            <li>It can improve the reliability of energy supply.</li>
+        </ul>
+
+        <div class="study-tip">
+            <strong>Exam tip:</strong> Practise explaining how energy
+            management can benefit people, the economy and the environment.
+        </div>
+    </section>
+
+    <section class="topic-section">
+        <h3>Term 4 Revision Checklist</h3>
+        <p>Before your examination, make sure you can:</p>
+        <ul>
+            <li>Explain the factors that influence soil formation.</li>
+            <li>Identify and describe the soil horizons.</li>
+            <li>Explain the causes and effects of soil erosion.</li>
+            <li>Suggest ways of preventing soil erosion.</li>
+            <li>Compare conventional and non-conventional energy sources.</li>
+            <li>Give advantages and disadvantages of coal, nuclear, hydro, solar and wind energy.</li>
+            <li>Explain the eight goals of energy management.</li>
+        </ul>
+    </section>
+
+    <a href="geography.html" class="back-link">
+        ← Back to Geography
+    </a>
+
+</main>
+
+<footer>
+    <p>Grade 11 Study Hub SA</p>
+    <p>Created by Andre Macamo</p>
+</footer>
+
+</body>
+</html>
