@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Hub SA | Grade 11 Learning Platform</title>
+
+    <meta name="description" content="Study Hub SA provides free Grade 11 study notes and educational resources for South African learners.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+
+            <a href="index.html" class="logo">
+                STUDY HUB <span>SA</span>
+            </a>
+
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="#subjects">Subjects</a>
+                <a href="#about">About Us</a>
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="welcome-label">
+                    WELCOME TO STUDY HUB SA
+                </span>
+
+                <h1>
+                    Your learning journey
+                    <span>starts here.</span>
+                </h1>
+
+                <p>
+                    Welcome to Study Hub SA, a learning platform
+                    created to help Grade 11 learners access
+                    study notes and educational resources easily.
+                </p>
+
+                <a href="#subjects" class="main-button">
+                    Explore Subjects →
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- SEARCH SECTION -->
+        <section class="search-section">
+
+            <h2>Find Your Study Materials</h2>
+
+            <p>
+                Looking for a subject? Search for it below.
+            </p>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search for a subject..."
+                aria-label="Search subjects"
+            >
+
+        </section>
+
+
+        <!-- SUBJECTS SECTION -->
+        <section class="subjects-section" id="subjects">
+
+            <div class="section-heading">
+
+                <span class="small-heading">START LEARNING</span>
+
+                <h2>Explore Your Subjects</h2>
+
+                <p>
+                    Choose a subject to access its available
+                    study materials and learning resources.
+                </p>
+
+            </div>
+
+
+            <div class="subject-container">
+
+                <!-- LIFE SCIENCES -->
+                <div class="subject-card" data-search="life sciences biology">
+
+                    <div class="subject-icon">🧬</div>
+
+                    <h3>Life Sciences</h3>
+
+                    <p>
+                        Explore Life Sciences notes and
+                        learning materials organised by topic.
+                    </p>
+
+                    <a href="life-sciences.html" class="subject-button">
+                        Explore Subject →
+                    </a>
+
+                </div>
+
+
+                <!-- GEOGRAPHY -->
+                <div class="subject-card" data-search="geography">
+
+                    <div class="subject-icon">🌍</div>
+
+                    <h3>Geography</h3>
+
+                    <p>
+                        Access Geography study materials
+                        and educational resources.
+                    </p>
+
+                    <a href="EXCELL GR 11.PDF" class="subject-button">
+                        Explore Subject →
+                    </a>
+
+                </div>
+
+
+                <!-- AGRICULTURAL SCIENCES -->
+                <div class="subject-card" data-search="agricultural sciences agriculture">
+
+                    <div class="subject-icon">🌱</div>
+
+                    <h3>Agricultural Sciences</h3>
+
+                    <p>
+                        Discover Agricultural Sciences
+                        notes and class learning materials.
+                    </p>
+
+                    <a href="GRADE 11 year notes and class activities.pdf"
+                       class="subject-button">
+                        Explore Subject →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <p id="noResults">
+                No matching subjects found.
+            </p>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+        <section class="about-section" id="about">
+
+            <span class="small-heading">ABOUT OUR PLATFORM</span>
+
+            <h2>Learning Made Easier</h2>
+
+            <p>
+                Study Hub SA is an educational platform
+                designed to make Grade 11 study materials
+                more accessible to learners across South Africa.
+            </p>
+
+            <p>
+                Our aim is to support learners by providing
+                organised study notes and useful educational
+                resources in one place.
+            </p>
+
+            <div class="founder">
+                Founded by <strong>Andre Macamo</strong>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <h3>STUDY HUB SA</h3>
+
+        <p>
+            Supporting learners. Building knowledge.
+        </p>
+
+        <p class="copyright">
+            © 2027 Study Hub SA. All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- SEARCH FUNCTION -->
+    <script>
+
+        const searchInput = document.getElementById("searchInput");
+
+        const subjectCards = document.querySelectorAll(".subject-card");
+
+        const noResults = document.getElementById("noResults");
+
+        searchInput.addEventListener("input", function () {
+
+            const searchValue = this.value.toLowerCase().trim();
+
+            let visibleCards = 0;
+
+            subjectCards.forEach(function (card) {
+
+                const subjectName = card.dataset.search.toLowerCase();
+
+                if (subjectName.includes(searchValue)) {
+
+                    card.style.display = "block";
+                    visibleCards++;
+
+                } else {
+
+                    card.style.display = "none";
+
+                }
+
+            });
+
+            noResults.style.display =
+                visibleCards === 0 ? "block" : "none";
+
+        });
+
+    </script>
+
+</body>
+</html>
