@@ -1,0 +1,142 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F4F7FC;
+    color: #172B4D;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #082B59, #1261A0);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+nav {
+    background: #061D3D;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 14px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #70C1FF;
+}
+
+main {
+    max-width: 1100px;
+    margin: auto;
+    padding: 25px 18px;
+}
+
+section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(196, 47, 104, 0.06);
+}
+
+h2 {
+    color: #0B4B83;
+    margin-bottom: 15px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 45px 25px;
+}
+
+.search-section {
+    text-align: center;
+}
+
+#searchInput {
+    width: 100%;
+    max-width: 650px;
+    padding: 15px;
+    border: 1px solid #BCCBDA;
+    border-radius: 8px;
+    font-size: 16px;
+    margin-top: 12px;
+}
+
+.subject-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.subject-card {
+    background: #EDF5FF;
+    border: 1px solid #D3E5FA;
+    border-radius: 10px;
+    padding: 25px;
+}
+
+.subject-card h3 {
+    color: #0B4B83;
+    margin-bottom: 12px;
+}
+
+.subject-card a {
+    display: inline-block;
+    margin-top: 15px;
+    background: #1261A0;
+    color: white;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+.subject-card a:hover {
+    background: #153764;
+}
+
+footer {
+    background: #143768;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 7px;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
